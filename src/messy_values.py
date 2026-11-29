@@ -32,3 +32,5 @@ checks = [
     # items pointing to missing orders or products
     "select count(*) from shop.order_items oi left join shop.orders o using (order_id) where o.order_id is null",
 ]          
+
+
