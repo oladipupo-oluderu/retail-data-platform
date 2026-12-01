@@ -11,7 +11,7 @@ def source_engine():
         f"{os.getenv('SOURCE_DB_PASSWORD')}@{os.getenv('SOURCE_DB_HOST')}:"
         f"{os.getenv('SOURCE_DB_PORT')}/{os.getenv('SOURCE_DB_NAME')}"
     )
-    return create_engine(url)
+    return create_engine(url, connect_args={"connect_timeout": 10})
 
 if __name__ == "__main__":
     with source_engine().connect() as conn:   # 'with' closes the connection for you
@@ -32,7 +32,7 @@ def warehouse_engine():
         port=int(os.getenv("WAREHOUSE_DB_PORT")),
         database=os.getenv("WAREHOUSE_DB_NAME"),
     )
-    return create_engine(url)
+    return create_engine(url, connect_args={"connect_timeout": 10})
 
 
 

@@ -43,3 +43,18 @@ Source: Supabase `shop` schema. 7 tables explored on 2026-11-26. Scripts used: `
 - products.sku: no duplicates
 - products: no product has `cost_price` above `unit_price`
 - order_items: no rows pointing to a missing order
+
+# logger check
+if __name__ == "__main__":
+    log = get_logger()
+    log.info("Logger works")
+-(.venv) (base) user@USERs-MacBook-Pro retail-data-platform % python src/logger.py
+-2026-11-30 23:01:40,939 | INFO | Logger works
+
+# Watermark test block
+if __name__ == "__main__":
+ from db import warehouse_engine
+ with warehouse_engine().begin() as conn:
+    print(get_watermark(conn, "orders"))
+
+-1970-01-01 00:00:00+00:00
