@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: stg_customers
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+
+  - name: stg_orders
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: status
+        data_tests:
+          - accepted_values:
+              values: ['completed', 'shipped', 'processing', 'cancelled', 'pending', 'refunded']
+
+  - name: stg_payments
+    columns:
+      - name: payment_id
+        data_tests: [unique, not_null]
+      - name: payment_method
+        data_tests:
+          - accepted_values:
+              values: ['bank_transfer', 'ussd', 'pay_on_delivery', 'wallet', 'card']
+      - name: payment_status
+        data_tests:
+          - accepted_values:
+              values: ['successful', 'failed', 'pending', 'refunded']
