@@ -95,8 +95,8 @@ I found and handled 12 issues in the source data (inconsistent status labels, 10
 
 | Question | Finding |
 | --- | --- |
-| Monthly revenue | [one line from your Q1 interpretation] |
-| Top products per category | [one line from your Q2 interpretation] |
-| Customer lifetime value | [one line from your Q3 interpretation] |
-| Payment success rate | [one line from your Q4 interpretation] |
-| New vs returning customers | [one line from your Q5 interpretation] |
+| Monthly revenue | Monthly revenue grew from about 3.2M in February to a peak of 8.9M in October (+17.6%); the 28.8% drop in November is misleading because the source data only runs to 23 November, so the month is incomplete. |
+| Top products per category | Smart Watch (4.39M, Electronics) is the best-selling product overall, and category leaders range from 4.39M down to 579K for Paperback Novel in Books & Stationery, with Electronics' leader earning about 1.7 times its runner-up (Bluetooth Speaker). |
+| Customer lifetime value | Lifetime value ranges from 0 to 639K: Gold customers (top 100) each have at least 237K, Silver covers about 133K to 235K, Bronze is below 133K, and 4 customers have no revenue at all; the top customer, Adebayo Abubakar, includes orders placed under his merged duplicate ID. |
+| Payment success rate | Success rates sit in a narrow 75-80% band, with pay_on_delivery (79.5%) and bank_transfer (79.4%) highest and card lowest (75.0%); pending and refunded attempts count as not successful. |
+| New vs returning customers |New customers fall from 55 in February to 11 in November while returning customers rise to 108 in October, so returning customers have outnumbered new ones since April and drive most of the growth. |
