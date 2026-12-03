@@ -1,0 +1,6 @@
+"payment_method","attempts","successful","success_rate_pct"
+"pay_on_delivery","312","248","79.5"
+"bank_transfer","349","277","79.4"
+"wallet","306","232","75.8"
+"ussd","326","247","75.8"
+"card","284","213","75.0"
