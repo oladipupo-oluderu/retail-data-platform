@@ -112,9 +112,9 @@ order by cm.month;
 
 -- Q1 Interpretation: Monthly revenue grew from about 3.2M in February to a peak of 8.9M in October (+17.6%); the 28.8% drop in November is misleading because the source data only runs to 23 November, so the month is incomplete.
 
--- Q2 Interpretation: Electric Shaver is the top seller in Beauty & Personal Care (1.73M), well ahead of Paperback Novel, the top seller in Books & Stationery (579K).
+-- Q2 Interpretation: Smart Watch (4.39M, Electronics) is the best-selling product overall, and category leaders range from 4.39M down to 579K for Paperback Novel in Books & Stationery, with Electronics' leader earning about 1.7 times its runner-up (Bluetooth Speaker).
 
--- Q3 Interpretation: The best customer, Adebayo Abubakar, has a lifetime value of about 639K, and his total includes the orders placed under his duplicate ID, which the deduplication merged.
+-- Q3 Interpretation: Lifetime value ranges from 0 to 639K: Gold customers (top 100) each have at least 237K, Silver covers about 133K to 235K, Bronze is below 133K, and 4 customers have no revenue at all; the top customer, Adebayo Abubakar, includes orders placed under his merged duplicate ID.
 
 -- Q4 Interpretation: Success rates sit in a narrow 75-80% band, with pay_on_delivery (79.5%) and bank_transfer (79.4%) highest and card lowest (75.0%); pending and refunded attempts count as not successful.
 
