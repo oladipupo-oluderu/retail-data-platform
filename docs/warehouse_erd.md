@@ -52,6 +52,7 @@ erDiagram
         numeric discount_pct
         numeric net_revenue
         numeric cost_amount
+        timestamptz updated_at
     }
     FACT_PAYMENTS {
         bigint payment_id PK
@@ -71,3 +72,5 @@ One row in `fact_payments` = one payment attempt for an order.
 ## Design decisions
 - Revenue is calculated from line items, not from `orders.total_amount`, because 7 stored totals were wrong.
 - `is_revenue` is true for orders with status `completed`, `shipped` or `processing`, so the revenue rule lives in one place.
+
+- `fact_order_items` is an incremental dbt model. Its `updated_at` is the later of the order item's and its order's `updated_at`, so a status change on an order refreshes its rows.

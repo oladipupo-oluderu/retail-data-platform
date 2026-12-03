@@ -31,6 +31,7 @@ python src/main.py
 
 ## Run records
 Every run is logged to `logs/pipeline.log` (start, end, rows read and loaded, errors). Sample:
+=== pipeline run finished in 12.2s | rows: categories=8, customers=310, addresses=465, products=48, orders=10, payments=10, order_items=10 ===
 
 ```
 [paste your 'pipeline run finished' line here]
