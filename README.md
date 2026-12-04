@@ -1,6 +1,6 @@
 # Online Retail Data Platform
 
-A data pipeline that copies an online shop's PostgreSQL data into a warehouse, cleans it into a star schema with dbt, and answers five business questions with SQL.
+This project is an end-to-end data pipeline that copies an online shop's PostgreSQL data into a warehouse, cleans it into a star schema with dbt, and answers five business questions with SQL. This is part the requirement for certification for The Incubator Hub, DSA 2.0 Data Engineering course.
 
 ## Architecture
 
