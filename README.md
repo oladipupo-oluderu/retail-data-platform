@@ -171,4 +171,5 @@ I used AI assistant "Claude Sonnet 5.5 medium" for:
 2. Troubleshooting
 3. Interpretation of codes i tested
 
-Project By: Oluderu Oladipupo Ademola
+## 👨‍💻 Author: 
+Oluderu Oladipupo Ademola
