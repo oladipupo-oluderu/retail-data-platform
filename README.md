@@ -166,10 +166,8 @@ I found and handled 12 issues in the source data (inconsistent status labels, 10
 
 
 ## ⚠️ Disclaimer: 
-I used AI assistant "Claude Sonnet 5.5 medium" for: 
-1. To explain the project to me in full
-2. Troubleshooting
-3. Interpretation of codes i tested
+I completed the Online Retail Data Platform capstone on my own after my group members stopped participating. I want to be open about something before my work is graded. I used an AI assistant (Claude) throughout the project: to explain the requirements, to draft code, SQL and dbt models, and to troubleshoot errors. 
+I ran, tested and debugged everything against the real database myself, and i draft the ReadMe myself.
 
 ## 👨‍💻 Author: 
 Oluderu Oladipupo Ademola 
