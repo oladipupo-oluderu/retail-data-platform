@@ -1,4 +1,4 @@
-# 🛒 Online Retail Data Platform
+# 🛒 Online Retail Data Platform [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24874664.svg)](https://doi.org/10.5281/zenodo.24874664)
 
 This project is an end-to-end data pipeline that copies an online shop's PostgreSQL data into a warehouse, cleans it into a star schema with dbt, and answers five business questions with SQL.
 
@@ -172,4 +172,6 @@ I used AI assistant "Claude Sonnet 5.5 medium" for:
 3. Interpretation of codes i tested
 
 ## 👨‍💻 Author: 
-Oluderu Oladipupo Ademola
+Oluderu Oladipupo Ademola 
+[ORCID](https://orcid.org/0009-0005-6223-7016)
+[LinkedIn](https://www.[linkedin.com/in/oladipupo-oluderu-84218695/]) 
