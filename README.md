@@ -7,10 +7,7 @@ Oluderu Oladipupo Ademola
 [ORCID](https://orcid.org/0009-0005-6223-7016)
 [LinkedIn](https://www.[linkedin.com/in/oladipupo-oluderu-84218695/]) 
 
-## ⚠️ Disclaimer: 
-I completed the Online Retail Data Platform capstone project on my own after all my group members ignored my call to participate. I want to be open about something before my work is graded. I used an AI assistant (Claude) throughout the project: to explain the requirements, to draft code, SQL and dbt models, and to troubleshoot errors. 
-But I ran, tested and debugged everything against the real database myself, and i draft the ReadMe myself.
-
+> **AI assistance disclosure:** This course capstone was completed by me but with substantial assistance from an AI assistant (Claude Sonnet 5.5, Anthropic). See [AI assistance disclosure](#ai-assistance-disclosure) for details.
 
 ## 🏗️ Architecture
 
@@ -173,3 +170,8 @@ I found and handled 12 issues in the source data (inconsistent status labels, 10
 | Customer lifetime value | Lifetime value ranges from 0 to 639K: Gold customers (top 100) each have at least 237K, Silver covers about 133K to 235K, Bronze is below 133K, and 4 customers have no revenue at all; the top customer, Adebayo Abubakar, includes orders placed under his merged duplicate ID. |
 | Payment success rate | Success rates sit in a narrow 75-80% band, with pay_on_delivery (79.5%) and bank_transfer (79.4%) highest and card lowest (75.0%); pending and refunded attempts count as not successful. |
 | New vs returning customers |New customers fall from 55 in February to 11 in November while returning customers rise to 108 in October, so returning customers have outnumbered new ones since April and drive most of the growth. |
+
+## AI assistance disclosure 
+I completed the Online Retail Data Platform capstone project on my own after all my group members ignored my call to participate. I want to be open about something before my work is graded. I used an AI assistant (Claude) throughout the project: to explain the requirements, to draft code, SQL and dbt models, and to troubleshoot errors. 
+But I ran, tested and debugged everything against the real database myself, and i draft the ReadMe myself.
+
