@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Online Retail Data Platform"
+message: "If you use this project, please cite it as below."
+type: software
+authors:
+  - family-names: "Oluderu"
+    given-names: "Oladipupo Demola"
+    orcid: "https://orcid.org/0009-0005-6223-7016"
+repository-code: "https://github.com/oladipupo-oluderu/retail-data-platform"
