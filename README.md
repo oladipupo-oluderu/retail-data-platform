@@ -4,10 +4,11 @@ This project is an end-to-end data pipeline that copies an online shop's Postgre
 
 ## 👨‍💻 Author: 
 Oluderu Oladipupo Ademola 
+Student ID: INC-2026-039531
 [ORCID](https://orcid.org/0009-0005-6223-7016)
 [LinkedIn](https://www.[linkedin.com/in/oladipupo-oluderu-84218695/]) 
 
-> **AI assistance disclosure:** This course capstone was completed by me but with substantial assistance from an AI assistant (Claude Sonnet 5.5, Anthropic). See [AI assistance disclosure](#ai-assistance-disclosure) for details.
+> **AI assistance disclosure:** This course capstone was completed by me but with some assistance from an AI assistant (Claude Sonnet 5.5, Anthropic). See [AI assistance disclosure](#ai-assistance-disclosure) for details.
 
 ## 🏗️ Architecture
 
@@ -94,7 +95,7 @@ erDiagram
 
 Full ERD: `docs/warehouse_erd.md`.
 
-## 🔄 Extract and load: Python (chosen option)
+## 🔄 Extract and load: Python
 
 I chose Python for full control over chunking, retries and logging.
 
@@ -147,7 +148,8 @@ Lineage graph: `docs/lineage_graph.png`.
 
 ## 📝 Run records
 
-Every run is logged to `logs/pipeline.log` (start, end, rows read, rows loaded, errors). Sample:
+Every run is logged to `logs/pipeline.log` (start, end, rows read, rows loaded, errors). 
+Example:
 
 ```
 === pipeline run finished in 12.2s | rows: categories=8, customers=310, addresses=465, products=48, orders=10, payments=10, order_items=10 ===
