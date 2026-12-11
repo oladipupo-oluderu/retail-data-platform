@@ -3,8 +3,10 @@
 This project is an end-to-end data pipeline that copies an online shop's PostgreSQL data into a warehouse, cleans it into a star schema with dbt, and answers five business questions with SQL.
 
 ## 👨‍💻 Author: 
-Oluderu Oladipupo Ademola.\ 
-Student ID: INC-2026-039531.\
+Oluderu Oladipupo Ademola.
+
+Student ID: INC-2026-039531.
+
 [ORCID](https://orcid.org/0009-0005-6223-7016)
 [LinkedIn](https://www.[linkedin.com/in/oladipupo-oluderu-84218695/]) .
 
