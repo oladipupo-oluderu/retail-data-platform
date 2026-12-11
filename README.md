@@ -10,7 +10,8 @@ Student ID: INC-2026-039531
 [ORCID](https://orcid.org/0009-0005-6223-7016)
 [LinkedIn](https://www.[linkedin.com/in/oladipupo-oluderu-84218695/]) 
 
-> **AI assistance disclosure:** This course capstone was completed by me but with some assistance from an AI assistant (Claude Sonnet 5.5, Anthropic), most especially in the aspect of troubleshooting. See [AI assistance disclosure](#ai-assistance-disclosure) for details.
+> **AI assistance disclosure:** This course capstone was completed by me but with some assistance from an AI assistant (Claude Sonnet 5.5, Anthropic), most especially in the aspect of troubleshooting.
+> See [AI assistance disclosure](#ai-assistance-disclosure) for details.
 
 ## 🏗️ Architecture
 
