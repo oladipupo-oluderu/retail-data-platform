@@ -173,6 +173,7 @@ I found and handled 12 issues in the source data (inconsistent status labels, 10
 
 ## 🤖 Disclosure
 ## AI assistance disclosure 
-I completed the Online Retail Data Platform capstone project on my own after all my group members ignored my call to participate. I want to be open about something before my work is graded. I used an AI assistant (Claude) throughout the project: to explain the requirements, to draft code, SQL and dbt models, and to troubleshoot errors. 
-But I ran, tested and debugged everything against the real database myself, and i draft the ReadMe myself.
+I completed the Online Retail Data Platform capstone project on my own without the input of my group members.
+I used an AI assistant (Claude) in some parts of the project: to explain the requirements, to draft advanced python codes and dbt models, also to troubleshoot errors encountered while i run codes. 
+But I wrote python codes and SQL scripts: ran, tested and debugged everything against the real database myself, and i draft the ReadMe.
 
